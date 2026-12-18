@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">18grudniaV2</string>
+    <string-array name="obowiazki">
+        <item>Zadanie</item>
+        <item>Sprawdzian</item>
+        <item>Posprzątać pokój</item>
+    </string-array>
+</resources>
